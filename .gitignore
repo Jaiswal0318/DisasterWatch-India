@@ -1,0 +1,86 @@
+# ============================================================
+# DisasterWatch India - .gitignore
+# Python / AI / ML / Flutter
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated ML models
+*.keras
+*.h5
+*.hdf5
+
+# Generated datasets
+sensor_data.csv
+
+# Python tooling / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Private / IP-sensitive documents
+PATENT_CLAIM.md
+
+# Flutter / Dart generated files
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/build/
+coverage/
+**/coverage/
+
+# Android build artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+# .vscode/
+
+# Miscellaneous
+*.class
+*.log
+*.swp
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
